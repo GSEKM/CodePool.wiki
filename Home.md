@@ -10,6 +10,6 @@ Passo 2: Configuração do sistema
 
 Usei uma maquina virtual, link das instruções para configuração e instalação do software.
 
-Uma maquina já configurada no Xubuntu pode ser baixada [https://drive.google.com/file/d/1CvfLRzKaWvMb5rGL0pAbqmDZPdf3qqC1/view?usp=sharing](aqui).
+Uma maquina já configurada no Xubuntu pode ser baixada [aqui.](https://drive.google.com/file/d/1CvfLRzKaWvMb5rGL0pAbqmDZPdf3qqC1/view?usp=sharing).
 
-Passo 3: Como obter os códigos para analise
+Passo 3: Como obter os códigos para análise
