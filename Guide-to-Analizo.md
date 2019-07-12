@@ -59,6 +59,3 @@ Module Metrics:
 - npm - Number of Public Methods
 - rfc - Response for a Class
 - sc - Structural Complexity
-
-Example of use:
-![](tty.gif)
